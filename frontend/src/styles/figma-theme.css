@@ -1,0 +1,201 @@
+/* Figma 风格组件样式 */
+
+/* 按钮 */
+.figma-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--figma-space-sm);
+  padding: 6px 12px;
+  border: none;
+  border-radius: var(--figma-radius-sm);
+  font-size: var(--figma-font-size-sm);
+  font-weight: 500;
+  cursor: pointer;
+  transition: background var(--figma-transition-fast),
+    box-shadow var(--figma-transition-fast);
+  line-height: 1.4;
+}
+
+.figma-btn-primary {
+  background: var(--figma-color-accent);
+  color: var(--figma-color-text-on-accent);
+}
+
+.figma-btn-primary:hover {
+  background: var(--figma-color-accent-hover);
+}
+
+.figma-btn-secondary {
+  background: var(--figma-color-surface);
+  color: var(--figma-color-text-primary);
+  border: 1px solid var(--figma-color-border);
+}
+
+.figma-btn-secondary:hover {
+  background: var(--figma-color-surface-hover);
+}
+
+.figma-btn-ghost {
+  background: transparent;
+  color: var(--figma-color-text-secondary);
+}
+
+.figma-btn-ghost:hover {
+  background: var(--figma-color-surface-hover);
+  color: var(--figma-color-text-primary);
+}
+
+.figma-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* 面板/卡片 */
+.figma-panel {
+  background: var(--figma-color-surface);
+  border: 1px solid var(--figma-color-border);
+  border-radius: var(--figma-radius-md);
+  overflow: hidden;
+}
+
+.figma-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--figma-space-sm) var(--figma-space-md);
+  border-bottom: 1px solid var(--figma-color-border);
+  font-size: var(--figma-font-size-xs);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--figma-color-text-tertiary);
+  user-select: none;
+}
+
+.figma-panel-body {
+  padding: var(--figma-space-md);
+}
+
+/* 输入框 */
+.figma-input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid var(--figma-color-border);
+  border-radius: var(--figma-radius-sm);
+  background: var(--figma-color-bg);
+  color: var(--figma-color-text-primary);
+  font-size: var(--figma-font-size-sm);
+  outline: none;
+  transition: border-color var(--figma-transition-fast);
+}
+
+.figma-input:focus {
+  border-color: var(--figma-color-border-focus);
+  box-shadow: 0 0 0 2px var(--figma-color-accent-light);
+}
+
+.figma-input::placeholder {
+  color: var(--figma-color-text-tertiary);
+}
+
+/* Tabs */
+.figma-tabs {
+  display: flex;
+  gap: 0;
+  border-bottom: 1px solid var(--figma-color-border);
+}
+
+.figma-tab {
+  padding: 8px 16px;
+  border: none;
+  background: transparent;
+  color: var(--figma-color-text-tertiary);
+  font-size: var(--figma-font-size-sm);
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  transition: all var(--figma-transition-fast);
+}
+
+.figma-tab:hover {
+  color: var(--figma-color-text-primary);
+}
+
+.figma-tab.active {
+  color: var(--figma-color-accent);
+  border-bottom-color: var(--figma-color-accent);
+}
+
+/* 分割线 */
+.figma-divider {
+  height: 1px;
+  background: var(--figma-color-border);
+  margin: var(--figma-space-sm) 0;
+}
+
+/* Tooltip */
+.figma-tooltip {
+  position: relative;
+}
+
+.figma-tooltip::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: calc(100% + 4px);
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 4px 8px;
+  background: var(--figma-color-text-primary);
+  color: var(--figma-color-bg);
+  font-size: var(--figma-font-size-xs);
+  border-radius: var(--figma-radius-sm);
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--figma-transition-fast);
+}
+
+.figma-tooltip:hover::after {
+  opacity: 1;
+}
+
+/* Badge */
+.figma-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 6px;
+  border-radius: 999px;
+  font-size: var(--figma-font-size-xs);
+  font-weight: 500;
+}
+
+.figma-badge-accent {
+  background: var(--figma-color-accent-light);
+  color: var(--figma-color-accent);
+}
+
+.figma-badge-success {
+  background: #e8faf0;
+  color: var(--figma-color-success);
+}
+
+.figma-badge-error {
+  background: #fde8ea;
+  color: var(--figma-color-error);
+}
+
+/* 进度条 */
+.figma-progress {
+  width: 100%;
+  height: 4px;
+  background: var(--figma-color-bg-secondary);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.figma-progress-bar {
+  height: 100%;
+  background: var(--figma-color-accent);
+  border-radius: 2px;
+  transition: width var(--figma-transition-normal);
+}

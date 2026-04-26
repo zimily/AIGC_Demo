@@ -1,0 +1,23 @@
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+pydantic>=2.7.0
+pydantic-settings>=2.3.0
+redis>=5.0.0
+hiredis>=3.0.0
+celery>=5.4.0
+Pillow>=10.3.0
+opencv-python-headless>=4.9.0
+torch>=2.1.0,<2.11
+diffusers>=0.28.0
+transformers>=4.41.0
+accelerate>=0.28.0
+sentencepiece>=0.2.0
+openai>=1.30.0
+anthropic>=0.30.0
+numpy>=1.26.0
+python-multipart>=0.0.9
+
+# GroundingDINO (optional)
+# git+https://github.com/IDEA-Research/GroundingDINO.git
+# SAM2 (optional)
+# git+https://github.com/facebookresearch/sam2.git
